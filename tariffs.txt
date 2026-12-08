@@ -1,0 +1,7 @@
+# Synthetic Category 16-style records. Amounts are integer INR.
+6E|DOMESTIC|CANCEL|24|2200|300|500|YES|indigo domestic economy cancellation unused ticket
+6E|DOMESTIC|CHANGE|24|1500|250|400|NO|indigo domestic date change reissue
+AI|DOMESTIC|CANCEL|24|1800|250|450|YES|air india domestic economy cancellation unused ticket
+AI|DOMESTIC|CHANGE|24|1100|200|350|NO|air india domestic date change reissue
+EK|GULF|CANCEL|48|3600|400|900|NO|emirates gulf economy international cancellation
+EK|GULF|CHANGE|48|3100|350|800|NO|emirates gulf international date change reissue
