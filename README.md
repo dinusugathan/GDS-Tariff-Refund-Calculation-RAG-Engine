@@ -2,6 +2,23 @@
 
 A portfolio implementation that parses synthetic Category 16-style tariff records, retrieves candidate rules, and calculates quotes with deterministic integer arithmetic. The parser accepts the pipe-delimited fixture format in `tariffs.txt`. The fixtures use illustrative carriers and entirely fictional fare terms.
 
+## Desktop walkthrough
+
+These recordings show the local applications running with fictional data. Each screenshot pair shows the workspace before and after an action.
+
+### Fare refund worksheet
+
+[![Screenshot of Fare refund worksheet](media/refund-result.png)](media/refund-result.png)
+
+[Watch the narrated MP4](https://raw.githubusercontent.com/dinusugathan/GDS-Tariff-Refund-Calculation-RAG-Engine/main/media/refund.mp4) · [Starting screen](media/refund-start.png) · [Result screen](media/refund-result.png)
+
+To run the desktop interface, install PyQt5 in your Python environment and launch it from this directory. Each window starts with a fresh sample session.
+
+```sh
+python -m pip install PyQt5
+python desktop.py
+```
+
 ## Run locally
 
 Python 3.10 or newer. Default retrieval combines BM25 with token cosine similarity. Exact carrier, market, and event matching are required for a quote, independent of search rank.
